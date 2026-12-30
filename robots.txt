@@ -1,1 +1,1 @@
-Sitemap: https://mubiomech.github.io/MuBiomech-Lab/sitemap.xml
+Sitemap: https://mubiomech.github.io/sitemap.xml
