@@ -14,7 +14,6 @@ header {
   flex-wrap: wrap;
   gap: 20px;
   padding: 20px;
-  box-shadow: var(--shadow);
 
   @if $sticky {
     position: sticky !important;
@@ -60,6 +59,7 @@ header a {
 
 .title {
   font-size: var(--large);
+  font-weight: var(--bold);
 }
 
 .subtitle {
@@ -101,7 +101,7 @@ nav {
   flex-wrap: wrap;
   gap: 10px;
   font-family: var(--heading);
-  text-transform: uppercase;
+  font-weight: var(--semi-bold);
 }
 
 nav > a {
@@ -110,6 +110,10 @@ nav > a {
 
 nav > a:hover {
   color: var(--primary);
+}
+
+nav > a[aria-current] {
+  box-shadow: 0 3px 0 var(--accent);
 }
 
 header:not([data-big]) {
@@ -164,5 +168,31 @@ header[data-big] {
 
   .subtitle {
     font-size: var(--large);
+  }
+}
+
+header[data-dark="true"] {
+  --background: #14263d;
+}
+
+[data-dark="true"] .logo {
+  .mark-m {
+    fill: #ffffff;
+  }
+
+  .mark-mu {
+    fill: #b9d9eb;
+  }
+
+  .stem-top {
+    stop-color: #ffffff;
+  }
+
+  .stem-mid {
+    stop-color: #dcecf5;
+  }
+
+  .stem-bottom {
+    stop-color: #b9d9eb;
   }
 }

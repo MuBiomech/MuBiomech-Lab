@@ -23,3 +23,7 @@ footer a:hover {
 footer .icon {
   font-size: var(--xl);
 }
+
+footer[data-dark="true"] {
+  --background: #14263d;
+}

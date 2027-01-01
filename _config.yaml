@@ -2,8 +2,7 @@
 title: Multiscale Biomechanics Laboratory
 subtitle:
 description: Our research develops multiscale computational tools that leverage rich experimental data to describe how biological systems adapt to pathological cues.
-header: images/background.jpg
-footer: images/background.jpg
+header-dark: true # navy banner in both light and dark mode
 proofer: false
 
 # site social media and other links
@@ -12,8 +11,6 @@ links:
   orcid: 0000-0002-9681-4708
   google-scholar: yN16BAsAAAAJ
   github: MuBiomech
-  twitter: MuBiomech
-  youtube: MuBiomech
 
 ### jekyll settings
 

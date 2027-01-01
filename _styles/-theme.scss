@@ -3,22 +3,22 @@
 
 // colors
 [data-dark="false"] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
+  --primary: #1d4f91;
+  --secondary: #b9d9eb;
+  --text: #14263d;
   --background: #ffffff;
-  --background-alt: #fafafa;
+  --background-alt: #eef3f9;
   --light-gray: #e0e0e0;
   --gray: #808080;
   --dark-gray: #404040;
   --overlay: #00000020;
 }
 [data-dark="true"] {
-  --primary: #0795d9;
-  --secondary: #075985;
+  --primary: #6cace4;
+  --secondary: #1d4f91;
   --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
+  --background: #101b2b;
+  --background-alt: #14263d;
   --light-gray: #404040;
   --gray: #808080;
   --dark-gray: #b0b0b0;
@@ -26,10 +26,13 @@
 }
 
 :root {
+  // highlight color, same in light and dark mode
+  --accent: #f0c75e;
+
   // font families
-  --title: "Barlow", sans-serif;
-  --heading: "Barlow", sans-serif;
-  --body: "Barlow", sans-serif;
+  --title: "Libre Franklin", sans-serif;
+  --heading: "Libre Franklin", sans-serif;
+  --body: "Libre Franklin", sans-serif;
   --code: "Roboto Mono", monospace;
 
   // font sizes
@@ -44,7 +47,7 @@
   --bold: 600;
 
   // text line spacing
-  --spacing: 2;
+  --spacing: 1.7;
   --compact: 1.5;
 
   // effects
