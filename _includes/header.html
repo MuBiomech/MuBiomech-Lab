@@ -63,3 +63,11 @@
     {% endfor %}
   </nav>
 </header>
+
+<div
+  class="mesh"
+  {% if page.url == "/" %}
+    data-big
+  {% endif %}
+  aria-hidden="true"
+></div>

@@ -1,0 +1,29 @@
+---
+---
+
+// row of triangles below header, colored like a finite element stress map
+// image repeats seamlessly, and is wide enough to show only one peak
+
+$collapse: 700px;
+
+.mesh {
+  flex-shrink: 0;
+  margin-top: -1px; // tuck under header to avoid hairline gap
+  height: 24px;
+  background: #1d4f91 url("../images/mesh-page.svg") top center / auto 100% repeat-x;
+
+  @media (max-width: $collapse) {
+    height: 16px;
+    background-image: url("../images/mesh-page-small.svg");
+  }
+}
+
+.mesh[data-big] {
+  height: 72px;
+  background-image: url("../images/mesh-home.svg");
+
+  @media (max-width: $collapse) {
+    height: 48px;
+    background-image: url("../images/mesh-home-small.svg");
+  }
+}

@@ -113,7 +113,7 @@ nav > a:hover {
 }
 
 nav > a[aria-current] {
-  box-shadow: 0 3px 0 var(--accent);
+  background: linear-gradient(var(--accent), var(--accent)) bottom / 100% 3px no-repeat;
 }
 
 header:not([data-big]) {
