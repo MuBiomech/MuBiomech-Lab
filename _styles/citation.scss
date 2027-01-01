@@ -48,6 +48,7 @@ $wrap: 800px;
 
 .citation-title,
 .citation-authors,
+.citation-note,
 .citation-details,
 .citation-description {
   width: 100%;
@@ -55,6 +56,12 @@ $wrap: 800px;
 
 .citation-title {
   font-weight: var(--semi-bold);
+}
+
+.citation-note {
+  margin-top: -5px;
+  color: var(--dark-gray);
+  font-size: 0.9rem;
 }
 
 .citation-text > .icon {

@@ -1,1 +1,68 @@
-[]
+# papers to add, beyond those from ORCID
+
+# Integrated Open-Source Framework for Simulation of Transcatheter Pulmonary Valves (preprint)
+- id: pmid:41333174
+
+# PhD dissertation and MS thesis (no DOIs, so details are entered by hand)
+- title: "The Tricuspid Valve: Mechanics, Microstructure, Modeling, and Simulation"
+  authors:
+    - Devin W. Laurence
+  publisher: PhD dissertation, University of Oklahoma
+  date: 2022-08-01
+  link: https://hdl.handle.net/11244/335878
+- title: "Investigations of the Tricuspid Heart Valve Function: An Integrated Computational-Experimental Approach"
+  authors:
+    - Devin W. Laurence
+  publisher: MS thesis, University of Oklahoma
+  date: 2019-05-10
+  link: https://hdl.handle.net/11244/319739
+
+# co-first authors (number of authors, from start of list, who contributed equally)
+- id: doi:10.1007/S10439-026-04310-7
+  co-first: 2
+- id: doi:10.1007/S10439-025-03959-W
+  co-first: 2
+- id: doi:10.1098/RSIF.2019.0069
+  co-first: 2
+- id: doi:10.3791/59170
+  co-first: 2
+- id: doi:10.1016/J.JMBBM.2018.08.037
+  co-first: 2
+- id: doi:10.1016/J.JMBBM.2018.07.024
+  co-first: 2
+- id: doi:10.1016/J.DIB.2018.09.073
+  co-first: 2
+
+# papers to hide (ids must match citations.yaml exactly)
+
+# preprints of papers that are also listed as published
+- id: doi:10.2139/ssrn.3577288
+  remove: true
+- id: doi:10.2139/ssrn.3782877
+  remove: true
+- id: doi:10.2139/ssrn.4065268
+  remove: true
+- id: doi:10.2139/ssrn.4102462
+  remove: true
+- id: doi:10.2139/ssrn.4142055
+  remove: true
+- id: pmid:39606725
+  remove: true
+
+# video versions of JoVE articles
+- id: doi:10.3791/59170-v
+  remove: true
+- id: doi:10.3791/63522-v
+  remove: true
+
+# journal cover image
+- id: doi:10.1002/cnm.3384
+  remove: true
+
+# broken duplicate of the transcatheter pulmonary valve preprint
+- id: wosuid:PPRN:156341345
+  remove: true
+
+# 2021 conference abstract, similar to journal paper doi:10.1016/J.CMA.2021.113960
+- id: doi:10.26226/morressier.612f6735bc981037241007c3
+  remove: true

@@ -5,6 +5,12 @@ description: Our research develops multiscale computational tools that leverage 
 header-dark: true # navy banner in both light and dark mode
 proofer: false
 
+# names to show in bold in publication author lists
+bold-authors:
+  - Devin W. Laurence
+  - Devin W Laurence
+  - Devin Laurence
+
 # site social media and other links
 links:
   email: laurenced@chop.edu

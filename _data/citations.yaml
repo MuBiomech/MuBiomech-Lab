@@ -1,6 +1,295 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.1016/j.actbio.2022.08.046
+- id: doi:10.1007/S11548-026-03682-4
+  title: Development and feasibility testing of a dynamic image-derived simulation
+    framework for assessing left atrioventricular valve repair strategies
+  authors:
+  - Stephen Ching
+  - Christopher Zelonis
+  - Christian Herz
+  - Patricia Sabin
+  - Matthew Daemer
+  - Muhammad Nuri
+  - Yan Wang
+  - Devin W. Laurence
+  - Jonathan M. Chen
+  - Lindsay S. Rogers
+  - Michael D. Quartermain
+  - John Moore
+  - Terry Peters
+  - Elvis Chen
+  - Matthew A. Jolley
+  publisher: International Journal of Computer Assisted Radiology and Surgery
+  date: '2026-06-08'
+  link: https://doi.org/hc2nt2
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/S10439-026-04310-7
+  title: Effect of Parametric Variation of Chordae Tendineae Structure on Simulated
+    Atrioventricular Valve Closure
+  authors:
+  - Nicolas R. Mangine
+  - Devin W. Laurence
+  - Patricia M. Sabin
+  - Wensi Wu
+  - Christian Herz
+  - Christopher N. Zelonis
+  - Justin S. Unger
+  - Csaba Pinter
+  - Andras Lasso
+  - Steve A. Maas
+  - Jeffrey A. Weiss
+  - Matthew A. Jolley
+  publisher: Annals of Biomedical Engineering
+  date: '2026-08-24'
+  link: https://doi.org/hc2nt3
+  orcid: 0000-0002-9681-4708
+  plugin: sources.py
+  file: sources.yaml
+  co-first: 2
+- id: doi:10.1093/CVR/CVAG190
+  title: Mechanosensing channels PIEZO1 and PIEZO2 regulate mitral valve serotonin-mediated
+    homeostasis and pathophysiology
+  authors:
+  - Stanley J Stachelek
+  - Emily J Hauber
+  - Xiaoqiu Yang
+  - Devin W Laurence
+  - Vitali Rusinkevich
+  - Peiran Lu
+  - Estibaliz Castillero
+  - Benjamin B Pressly
+  - Claire Brady
+  - Nikia T Toomey
+  - Ilia Fishbein
+  - Alexis Martinez
+  - Alireza Mohammad Karim
+  - Ephraim Jacobson
+  - Dov Levine
+  - Shawnaleh Cada
+  - Kenneth B Margulies
+  - Kenneth C Bedi
+  - George M Anderson
+  - Abba M Krieger
+  - Liming Pei
+  - Giovanni Ferrari
+  - Robert J Levy
+  publisher: Cardiovascular Research
+  date: '2026-09-03'
+  link: https://doi.org/hc2nt8
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.ACTBIO.2026.06.040
+  title: Pyriphenone modification of glutaraldehyde pretreated bovine pericardium
+    mitigates advanced glycation end products, calcification, and platelet adhesion
+  authors:
+  - Andrey Zakharchenko
+  - Nikia T. Toomey
+  - Ivan Alferiev
+  - Alexis Martinez
+  - Devin Laurence
+  - Oksana Horyn
+  - Alireza Mohammad Karim
+  - Arianna Adamo
+  - Hajime Takano
+  - Chandrasekaran Nagaswami
+  - Stanley J. Stachelek
+  - Giovanni Ferrari
+  - Robert J. Levy
+  publisher: Acta Biomaterialia
+  date: '2026-08-01'
+  link: https://doi.org/hc2nt9
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/S10439-025-03959-W
+  title: Simulation of Transcatheter Therapies for Atrioventricular Valve Regurgitation
+    in an Open-Source Finite Element Simulation Framework
+  authors:
+  - Seda Aslan
+  - Nicolas R. Mangine
+  - Devin W. Laurence
+  - Patricia M. Sabin
+  - Wensi Wu
+  - Christian Herz
+  - Justin S. Unger
+  - Steve A. Maas
+  - Matthew J. Gillespie
+  - Jeffrey A. Weiss
+  - Matthew A. Jolley
+  publisher: Annals of Biomedical Engineering
+  date: '2026-05-12'
+  link: https://doi.org/hc2nvb
+  orcid: 0000-0002-9681-4708
+  plugin: sources.py
+  file: sources.yaml
+  co-first: 2
+- id: doi:10.3389/FBIOE.2025.1606425
+  title: Evaluation of the effects of clearing agents, fixation, and process durations
+    on cardiovascular tissue imaging with second harmonic generation and multi-photon
+    modalities
+  authors:
+  - Maedeh Makki
+  - Zachary A. Molander
+  - Sergio A. Pineda-Castillo
+  - Devin W. Laurence
+  - Shubhra Singhal
+  - Yasmin Eltwafsha
+  - Gerhard A. Holzapfel
+  - Tingting Gu
+  - Chung-Hao Lee
+  publisher: Frontiers in Bioengineering and Biotechnology
+  date: '2025-07-25'
+  link: https://doi.org/hc2nvd
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/S10439-024-03637-3
+  title: 'FEBio FINESSE: An Open-Source Finite Element Simulation Approach to Estimate
+    In Vivo Heart Valve Strains Using Shape Enforcement'
+  authors:
+  - Devin W. Laurence
+  - Patricia M. Sabin
+  - Analise M. Sulentic
+  - Matthew Daemer
+  - Steve A. Maas
+  - Jeffrey A. Weiss
+  - Matthew A. Jolley
+  publisher: Annals of Biomedical Engineering
+  date: '2024-11-05'
+  link: https://doi.org/hc2nvf
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/S10439-023-03408-6
+  title: Bayesian Optimization-Based Inverse Finite Element Analysis for Atrioventricular
+    Heart Valves
+  authors:
+  - Colton J. Ross
+  - Devin W. Laurence
+  - Ankush Aggarwal
+  - Ming-Chen Hsu
+  - Arshid Mir
+  - Harold M. Burkhart
+  - Chung-Hao Lee
+  publisher: Annals of Biomedical Engineering
+  date: '2023-11-21'
+  link: https://doi.org/hc2nvj
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.ECHO.2023.11.011
+  title: Euclidean and Shape-Based Analysis of the Dynamic Mitral Annulus in Children
+    using a Novel Open-Source Framework
+  authors:
+  - Silvani Amin
+  - Hannah Dewey
+  - Andras Lasso
+  - Patricia Sabin
+  - Ye Han
+  - Jared Vicory
+  - Beatriz Paniagua
+  - Christian Herz
+  - Hannah Nam
+  - Alana Cianciulli
+  - Maura Flynn
+  - Devin W. Laurence
+  - David Harrild
+  - Gabor Fichtinger
+  - Meryl S. Cohen
+  - Matthew A. Jolley
+  publisher: Journal of the American Society of Echocardiography
+  date: '2024-02-01'
+  link: https://doi.org/hc2nvk
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.JMBBM.2023.105657
+  title: 'A Bayesian constitutive model selection framework for biaxial mechanical
+    testing of planar soft tissues: Application to porcine aortic valves'
+  authors:
+  - Ankush Aggarwal
+  - Luke T. Hudson
+  - Devin W. Laurence
+  - Chung-Hao Lee
+  - Sanjay Pant
+  publisher: Journal of the Mechanical Behavior of Biomedical Materials
+  date: '2023-02-01'
+  link: https://doi.org/gswwbx
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.JBIOMECH.2023.111829
+  title: An investigation of how specimen dimensions affect biaxial mechanical characterizations
+    with CellScale BioTester and constitutive modeling of porcine tricuspid valve
+    leaflets
+  authors:
+  - Devin W. Laurence
+  - Shuodao Wang
+  - Rui Xiao
+  - Jin Qian
+  - Arshid Mir
+  - Harold M. Burkhart
+  - Gerhard A. Holzapfel
+  - Chung-Hao Lee
+  publisher: Journal of Biomechanics
+  date: '2023-11-01'
+  link: https://doi.org/hc2nvn
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.JMBBM.2023.105858
+  title: The effects of leaflet material properties on the simulated function of regurgitant
+    mitral valves
+  authors:
+  - Wensi Wu
+  - Stephen Ching
+  - Patricia Sabin
+  - Devin W. Laurence
+  - Steve A. Maas
+  - Andras Lasso
+  - Jeffrey A. Weiss
+  - Matthew A. Jolley
+  publisher: Journal of the Mechanical Behavior of Biomedical Materials
+  date: '2023-06-01'
+  link: https://doi.org/hc2nvq
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/978-3-030-92339-6_9
+  title: Advances in Experimental and Computational Biomechanics of the Tricuspid
+    Heart Valve
+  authors:
+  - Chung-Hao Lee
+  - Devin W. Laurence
+  - Colton J. Ross
+  - Luke T. Hudson
+  publisher: Studies in Mechanobiology, Tissue Engineering and Biomaterials
+  date: '2022-01-01'
+  link: https://doi.org/hc2nvt
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.JMBBM.2022.105401
+  title: Ex vivo experimental characterizations for understanding the interrelationship
+    between tissue mechanics and collagen microstructure of porcine mitral valve leaflets
+  authors:
+  - Daniel J. Fitzpatrick
+  - Kevin Pham
+  - Colton J. Ross
+  - Luke T. Hudson
+  - Devin W. Laurence
+  - Yue Yu
+  - Chung-Hao Lee
+  publisher: Journal of the Mechanical Behavior of Biomedical Materials
+  date: '2022-10-01'
+  link: https://doi.org/hc2nv4
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.ACTBIO.2022.08.046
   title: Benchtop characterization of the tricuspid valve leaflet pre-strains
   authors:
   - Devin W. Laurence
@@ -16,7 +305,37 @@
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.actbio.2022.07.036
+- id: doi:10.3791/63522
+  title: Layer Microdissection of Tricuspid Valve Leaflets for Biaxial Mechanical
+    Characterization and Microstructural Quantification
+  authors:
+  - Katherine M. Casey
+  - Devin W. Laurence
+  - Mulan Tang
+  - Chung-Hao Lee
+  publisher: Journal of Visualized Experiments
+  date: '2022-02-10'
+  link: https://doi.org/hc2nv7
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.JMBBM.2021.104907
+  title: Linking collagen fiber architecture to tissue-level biaxial mechanical behaviors
+    of porcine semilunar heart valve cusps
+  authors:
+  - Luke T. Hudson
+  - Devin W. Laurence
+  - Hunter M. Lau
+  - Brennan T. Mullins
+  - Deenna D. Doan
+  - Chung-Hao Lee
+  publisher: Journal of the Mechanical Behavior of Biomedical Materials
+  date: '2022-01-01'
+  link: https://doi.org/hc2nq7
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.ACTBIO.2022.07.036
   title: Linking the region-specific tissue microstructure to the biaxial mechanical
     properties of the porcine left anterior descending artery
   authors:
@@ -34,56 +353,25 @@
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.jmbbm.2021.104907
-  title: Linking collagen fiber architecture to tissue-level biaxial mechanical behaviors
-    of porcine semilunar heart valve cusps
+- id: doi:10.1038/S41598-021-82991-X
+  title: A pilot study on biaxial mechanical, collagen microstructural, and morphological
+    characterizations of a resected human intracranial aneurysm tissue
   authors:
-  - Luke T. Hudson
   - Devin W. Laurence
-  - Hunter M. Lau
-  - Brennan T. Mullins
-  - Deenna D. Doan
+  - Hannah Homburg
+  - Feng Yan
+  - Qinggong Tang
+  - Kar-Ming Fung
+  - Bradley N. Bohnstedt
+  - Gerhard A. Holzapfel
   - Chung-Hao Lee
-  publisher: Journal of the Mechanical Behavior of Biomedical Materials
-  date: '2022-01-01'
-  link: https://doi.org/hc2nq7
+  publisher: Scientific Reports
+  date: '2021-02-10'
+  link: https://doi.org/hc2nv9
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.2139/ssrn.4102462
-  title: Benchtop Characterization of the Tricuspid Valve Leaflet Pre-Strains
-  authors:
-  - Devin  W. Laurence
-  - Colton  J. Ross
-  - Ming-Chen Hsu
-  - Harold  M. Burkhart
-  - Arshid Mir
-  - Gerhard  A. Holzapfel
-  - Chung-Hao Lee
-  publisher: Elsevier BV
-  date: '2022-01-01'
-  link: https://doi.org/hc2nq8
-  orcid: 0000-0002-9681-4708
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.2139/ssrn.4142055
-  title: Ex Vivo Experimental Characterizations for Understanding the Interrelationship
-    between Tissue Mechanics and Collagen Microstructure of Porcine Mitral Valve Leaflets
-  authors:
-  - Daniel Fitzpatrick
-  - Kevin Pham
-  - Colton  J. Ross
-  - Luke  T. Hudson
-  - Devin  W. Laurence
-  - Yue Yu
-  - Chung-Hao Lee
-  publisher: Elsevier BV
-  date: '2022-01-01'
-  link: https://doi.org/hc2nq9
-  orcid: 0000-0002-9681-4708
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1016/j.dib.2021.107664
+- id: doi:10.1016/J.DIB.2021.107664
   title: "An in-silico benchmark for the tricuspid heart valve \u2013 Geometry, finite\
     \ element mesh, Abaqus simulation, and result data set"
   authors:
@@ -97,7 +385,19 @@
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.actbio.2021.08.043
+- id: doi:10.1115/1.4052612
+  title: "Determination of a Strain Energy Density Function for the Tricuspid Valve\
+    \ Leaflets Using Constant Invariant\u2010Based Mechanical Characterizations"
+  authors:
+  - Devin W. Laurence
+  - "Chung\u2010Hao Lee"
+  publisher: Journal of Biomechanical Engineering
+  date: '2021-10-27'
+  link: https://doi.org/hc2nwb
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.ACTBIO.2021.08.043
   title: Effects of enzyme-based removal of collagen and elastin constituents on the
     biaxial mechanical responses of porcine atrioventricular heart valve anterior
     leaflets
@@ -126,7 +426,20 @@
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.cma.2021.113960
+- id: doi:10.1016/J.JBIOMECH.2020.110124
+  title: Manifold learning based data-driven modeling for soft biological tissues
+  authors:
+  - Qizhi He
+  - Devin W. Laurence
+  - Chung-Hao Lee
+  - Jiun-Shyan Chen
+  publisher: Journal of Biomechanics
+  date: '2021-03-01'
+  link: https://doi.org/hc2nwd
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.CMA.2021.113960
   title: Parameterization, geometric modeling, and isogeometric analysis of tricuspid
     valves
   authors:
@@ -144,45 +457,7 @@
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1002/cnm.3346
-  title: "A pilot\n                    <i>in silico</i>\n                    modeling\u2010\
-    based study of the pathological effects on the biomechanical function of tricuspid\
-    \ valves"
-  authors:
-  - Devin W. Laurence
-  - Emily L. Johnson
-  - "Ming\u2010Chen Hsu"
-  - Ryan Baumwart
-  - Arshid Mir
-  - Harold M. Burkhart
-  - Gerhard A. Holzapfel
-  - Yi Wu
-  - "Chung\u2010Hao Lee"
-  publisher: International Journal for Numerical Methods in Biomedical Engineering
-  date: '2020-05-08'
-  link: https://doi.org/g8jxp5
-  orcid: 0000-0002-9681-4708
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1002/cnm.3384
-  title: Cover Image
-  authors:
-  - Devin W. Laurence
-  - Emily L. Johnson
-  - "Ming\u2010Chen Hsu"
-  - Ryan Baumwart
-  - Arshid Mir
-  - Harold M. Burkhart
-  - Gerhard A. Holzapfel
-  - Yi Wu
-  - "Chung\u2010Hao Lee"
-  publisher: International Journal for Numerical Methods in Biomedical Engineering
-  date: '2020-07-01'
-  link: https://doi.org/hc2nrd
-  orcid: 0000-0002-9681-4708
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.3390/bioengineering7020060
+- id: doi:10.3390/BIOENGINEERING7020060
   title: A Pilot Study on Linking Tissue Mechanics with Load-Dependent Collagen Microstructures
     in Porcine Tricuspid Valve Leaflets
   authors:
@@ -204,7 +479,103 @@
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1098/rsif.2019.0069
+- id: doi:10.1002/CNM.3346
+  title: "A pilot\n                    <i>in silico</i>\n                    modeling\u2010\
+    based study of the pathological effects on the biomechanical function of tricuspid\
+    \ valves"
+  authors:
+  - Devin W. Laurence
+  - Emily L. Johnson
+  - "Ming\u2010Chen Hsu"
+  - Ryan Baumwart
+  - Arshid Mir
+  - Harold M. Burkhart
+  - Gerhard A. Holzapfel
+  - Yi Wu
+  - "Chung\u2010Hao Lee"
+  publisher: International Journal for Numerical Methods in Biomedical Engineering
+  date: '2020-05-08'
+  link: https://doi.org/g8jxp5
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.JMBBM.2019.103438
+  title: An investigation of the effect of freezing storage on the biaxial mechanical
+    properties of excised porcine tricuspid valve anterior leaflets
+  authors:
+  - Grace A. Duginski
+  - Colton J. Ross
+  - Devin W. Laurence
+  - Cortland H. Johns
+  - Chung-Hao Lee
+  publisher: Journal of the Mechanical Behavior of Biomedical Materials
+  date: '2020-01-01'
+  link: https://doi.org/g65225
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/S10439-020-02464-6
+  title: "Mechanics of Porcine Heart Valves\u2019 Strut Chordae Tendineae Investigated\
+    \ as a Leaflet\u2013Chordae\u2013Papillary Muscle Entity"
+  authors:
+  - Colton J. Ross
+  - Devin W. Laurence
+  - Ming-Chen Hsu
+  - Ryan Baumwart
+  - Yan D. Zhao
+  - Arshid Mir
+  - Harold M. Burkhart
+  - Gerhard A. Holzapfel
+  - Yi Wu
+  - Chung-Hao Lee
+  publisher: Annals of Biomedical Engineering
+  date: '2020-01-31'
+  link: https://doi.org/g8jxp4
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.ACTBIO.2019.06.049
+  title: An investigation of layer-specific tissue biomechanics of porcine atrioventricular
+    valve anterior leaflets
+  authors:
+  - Katherine E. Kramer
+  - Colton J. Ross
+  - Devin W. Laurence
+  - Anju R. Babu
+  - Yi Wu
+  - Rheal A. Towner
+  - Arshid Mir
+  - Harold M. Burkhart
+  - Gerhard A. Holzapfel
+  - Chung-Hao Lee
+  publisher: Acta Biomaterialia
+  date: '2019-09-01'
+  link: https://doi.org/hc2nww
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/J.JBIOMECH.2018.11.015
+  title: An investigation of regional variations in the biaxial mechanical properties
+    and stress relaxation behaviors of porcine atrioventricular heart valve leaflets
+  authors:
+  - Devin Laurence
+  - Colton Ross
+  - Samuel Jett
+  - Cortland Johns
+  - Allyson Echols
+  - Ryan Baumwart
+  - Rheal Towner
+  - Jun Liao
+  - Pietro Bajona
+  - Yi Wu
+  - Chung-Hao Lee
+  publisher: Journal of Biomechanics
+  date: '2019-01-01'
+  link: https://doi.org/hc2nrg
+  orcid: 0000-0002-9681-4708
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1098/RSIF.2019.0069
   title: An investigation of the glycosaminoglycan contribution to biaxial mechanical
     behaviours of porcine atrioventricular heart valve leaflets
   authors:
@@ -226,9 +597,24 @@
   date: '2019-07-01'
   link: https://doi.org/gqwhzb
   orcid: 0000-0002-9681-4708
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.3390/bioengineering6020047
+  plugin: sources.py
+  file: sources.yaml
+  co-first: 2
+- id: doi:10.3791/59170
+  title: Biaxial Mechanical Characterizations of Atrioventricular Heart Valves
+  authors:
+  - Colton Ross
+  - Devin Laurence
+  - Yi Wu
+  - Chung-Hao Lee
+  publisher: Journal of Visualized Experiments
+  date: '2019-04-09'
+  link: https://doi.org/g8nm8m
+  orcid: 0000-0002-9681-4708
+  plugin: sources.py
+  file: sources.yaml
+  co-first: 2
+- id: doi:10.3390/BIOENGINEERING6020047
   title: "Mechanics of the Tricuspid Valve\u2014From Clinical Diagnosis/Treatment,\
     \ In-Vivo and In-Vitro Investigations, to Patient-Specific Biomechanical Modeling"
   authors:
@@ -251,9 +637,9 @@
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.jbiomech.2018.11.015
-  title: An investigation of regional variations in the biaxial mechanical properties
-    and stress relaxation behaviors of porcine atrioventricular heart valve leaflets
+- id: doi:10.1016/J.DIB.2019.103961
+  title: Regional biaxial mechanical data of the mitral and tricuspid valve anterior
+    leaflets
   authors:
   - Devin Laurence
   - Colton Ross
@@ -266,13 +652,52 @@
   - Pietro Bajona
   - Yi Wu
   - Chung-Hao Lee
-  publisher: Journal of Biomechanics
-  date: '2019-01-01'
-  link: https://doi.org/hc2nrg
+  publisher: Data in Brief
+  date: '2019-06-01'
+  link: https://doi.org/hc2nw2
   orcid: 0000-0002-9681-4708
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.jmbbm.2018.08.037
+- id: doi:10.1016/J.JMBBM.2018.07.024
+  title: An investigation of the anisotropic mechanical properties and anatomical
+    structure of porcine atrioventricular heart valves
+  authors:
+  - Samuel Jett
+  - Devin Laurence
+  - Robert Kunkel
+  - Anju R. Babu
+  - Katherine Kramer
+  - Ryan Baumwart
+  - Rheal Towner
+  - Yi Wu
+  - Chung-Hao Lee
+  publisher: Journal of the Mechanical Behavior of Biomedical Materials
+  date: '2018-11-01'
+  link: https://doi.org/hb965n
+  orcid: 0000-0002-9681-4708
+  plugin: sources.py
+  file: sources.yaml
+  co-first: 2
+- id: doi:10.1016/J.DIB.2018.09.073
+  title: Biaxial mechanical data of porcine atrioventricular valve leaflets
+  authors:
+  - Samuel Jett
+  - Devin Laurence
+  - Robert Kunkel
+  - Anju R. Babu
+  - Katherine Kramer
+  - Ryan Baumwart
+  - Rheal Towner
+  - Yi Wu
+  - Chung-Hao Lee
+  publisher: Data in Brief
+  date: '2018-12-01'
+  link: https://doi.org/hc2nw3
+  orcid: 0000-0002-9681-4708
+  plugin: sources.py
+  file: sources.yaml
+  co-first: 2
+- id: doi:10.1016/J.JMBBM.2018.08.037
   title: Synthesis and characterization of bio-compatible shape memory polymers with
     potential applications to endovascular embolization of intracranial aneurysms
   authors:
@@ -290,24 +715,49 @@
   date: '2018-12-01'
   link: https://doi.org/gqq93s
   orcid: 0000-0002-9681-4708
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1016/j.jmbbm.2018.07.024
-  title: An investigation of the anisotropic mechanical properties and anatomical
-    structure of porcine atrioventricular heart valves
+  plugin: sources.py
+  file: sources.yaml
+  co-first: 2
+- id: pmid:41333174
+  title: Integrated Open-Source Framework for Simulation of Transcatheter Pulmonary
+    Valves in Native Right Ventricular Outflow Tracts.
   authors:
-  - Samuel Jett
-  - Devin Laurence
-  - Robert Kunkel
-  - Anju R. Babu
-  - Katherine Kramer
-  - Ryan Baumwart
-  - Rheal Towner
-  - Yi Wu
-  - Chung-Hao Lee
-  publisher: Journal of the Mechanical Behavior of Biomedical Materials
-  date: '2018-11-01'
-  link: https://doi.org/hb965n
-  orcid: 0000-0002-9681-4708
-  plugin: orcid.py
-  file: orcid.yaml
+  - Christopher N Zelonis
+  - Jalaj Maheshwari
+  - Wensi Wu
+  - Steve A Maas
+  - Seda Aslan
+  - Kyle Sunderland
+  - Stephen Ching
+  - Ashley Koluda
+  - Yuval Barak-Corren
+  - Nicolas Mangine
+  - Patricia M Sabin
+  - Andras Lasso
+  - Devin W Laurence
+  - Christian Herz
+  - Matthew J Gillespie
+  - Jeffrey A Weiss
+  - Matthew A Jolley
+  publisher: ArXiv
+  date: '2025-11-20'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/41333174
+  plugin: sources.py
+  file: sources.yaml
+- title: 'The Tricuspid Valve: Mechanics, Microstructure, Modeling, and Simulation'
+  authors:
+  - Devin W. Laurence
+  publisher: PhD dissertation, University of Oklahoma
+  date: '2022-08-01'
+  link: https://hdl.handle.net/11244/335878
+  plugin: sources.py
+  file: sources.yaml
+- title: 'Investigations of the Tricuspid Heart Valve Function: An Integrated Computational-Experimental
+    Approach'
+  authors:
+  - Devin W. Laurence
+  publisher: MS thesis, University of Oklahoma
+  date: '2019-05-10'
+  link: https://hdl.handle.net/11244/319739
+  plugin: sources.py
+  file: sources.yaml
