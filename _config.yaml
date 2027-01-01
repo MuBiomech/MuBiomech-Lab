@@ -1,16 +1,16 @@
 # site properties and page defaults
-title: MuBiomech
-subtitle: 
-description: An engaging 1-3 sentence description of your lab.
+title: Multiscale Biomechanics Laboratory
+subtitle:
+description: Our research develops multiscale computational tools that leverage rich experimental data to describe how biological systems adapt to pathological cues.
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
 
 # site social media and other links
 links:
-  email: contact@MuBiomech.com
-  orcid: 0000-0001-8713-9213
-  google-scholar: ETJoidYAAAAJ
+  email: laurenced@chop.edu
+  orcid: 0000-0002-9681-4708
+  google-scholar: yN16BAsAAAAJ
   github: MuBiomech
   twitter: MuBiomech
   youtube: MuBiomech
